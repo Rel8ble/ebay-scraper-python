@@ -2,7 +2,7 @@
 
 eBay scraper Python example: get eBay search results (price, condition, shipping, units sold, seller rating, sponsored flag) as JSON or CSV for any keyword on ebay.com, ebay.co.uk, ebay.de and other eBay sites, with no eBay API key and no browser. It calls the [eBay Search Scraper](https://apify.com/rel8ble/ebay-search-scraper) actor on Apify through `apify-client`.
 
-> I built this actor; it's a paid tool on Apify ($0.60 per 1,000 listings, no start fee). This repo is a free example of how to use it.
+> I built this actor; it's a paid tool on Apify ($0.45 per 1,000 listings, no start fee). This repo is a free example of how to use it.
 
 ## Quick start (Python)
 
@@ -113,7 +113,7 @@ Best sellers by units sold (soldCount shown on the card):
 
 ## Price and limits
 
-- $0.60 per 1,000 listings saved, no start fee. Failed requests are never charged.
+- $0.45 per 1,000 listings saved, no start fee. Failed requests are never charged.
 - One eBay page holds up to 240 listings; split wide searches by price band or category to go deeper.
 - `soldCount` and `watchers` only exist when eBay prints them on the card.
 - `shippingCost` is what eBay quoted to the run's proxy location, which can differ from your own address. Treat it as a guide and compare item prices first.
